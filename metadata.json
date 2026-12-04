@@ -1,0 +1,6 @@
+{
+  "name": "Zang Studio AI",
+  "description": "Studio web generator & editor foto serta video AI multi-provider dengan Google Gemini, OpenRouter Model ZANG, Kling AI Model ZAHRA, dan Pollinations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
